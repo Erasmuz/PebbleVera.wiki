@@ -1,6 +1,6 @@
 Todo
 * Poll Devices Status
-* Refresh Buttons
+* <s> Refresh Buttons </s>
 * <s> Dimmer Slider </s>
 * Camera Images
 * Alarm Arm/Disarm
