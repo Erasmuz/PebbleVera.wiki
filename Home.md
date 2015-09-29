@@ -1,5 +1,5 @@
 Todo
-* Poll Devices Status
+* <s> Poll Devices Status </s>
 * <s> Refresh Buttons </s>
 * <s> Dimmer Slider </s>
 * Camera Images
