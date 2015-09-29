@@ -5,5 +5,5 @@ Todo
 * Camera Images
 * Alarm Arm/Disarm
 * LAN Only
-
+* Thermostat Control
 
